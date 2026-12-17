@@ -1,0 +1,12 @@
+# Environment to run Molmo2-7B-O with prompt_huggingface.py, as Molmo2 fails to run on Transformers v5
+transformers==4.57.1
+torch==2.9.0
+torchvision==0.24.0
+accelerate==1.10.1
+einops==0.8.1
+datasets==4.2.0
+numpy==2.2.6
+pandas==2.3.3
+pillow==11.3.0
+tqdm==4.67.1
+python-dotenv==1.2.2

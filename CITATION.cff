@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: >-
+  Code for "Rubric framing alters AI evaluators'
+  performance in applying human rules"
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Aaron
+    family-names: Serianni
+    affiliation: Massachusetts Institute of Technology
+    orcid: 'https://orcid.org/0009-0007-7703-5307'
+repository-code: 'https://github.com/aaronserianni/normative-evaluators'
+abstract: >-
+  Experimental, analysis, and visualization code for the
+  manuscript "Rubric framing alters AI evaluators'
+  performance in applying human rules"
+license: MIT
+version: 1.0.0
+date-released: '2026-12-16'
+references:
+  - type: data
+    title: >-
+      LLM outputs for "Rubric framing alters AI evaluators'
+      performance in applying human rules"
+    authors:
+      - given-names: Aaron
+        family-names: Serianni
+    doi: 10.5281/zenodo.25301567
+    

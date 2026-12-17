@@ -1,0 +1,30 @@
+[project]
+name = "normative-evaluators"
+version = "1.0.0"
+requires-python = "==3.12.*"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "statsmodels",
+    "matplotlib",
+    "Pillow",
+    "tqdm",
+    "python-dotenv",
+    "certifi",
+    "openai",
+    "datasets",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "ipywidgets>=8.1.8",
+]
+models = [
+    "vllm==0.23.0",
+    "transformers==5.10.1",
+    "accelerate",
+    "kernels<0.2.0",
+]
