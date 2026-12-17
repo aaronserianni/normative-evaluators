@@ -18,6 +18,7 @@ abstract: >-
   performance in applying human rules"
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.25314509
 date-released: '2026-12-16'
 references:
   - type: data

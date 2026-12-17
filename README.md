@@ -1,6 +1,7 @@
 # Rubric framing alters AI evaluators’ performance in applying human rules
 
 This repository contains experimental, analysis, and visualization code for the manuscript "Rubric framing alters AI evaluators’ performance in applying human rules".
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25314509.svg)](https://doi.org/10.5281/zenodo.25314509)
 
 ## Repository structure
 
